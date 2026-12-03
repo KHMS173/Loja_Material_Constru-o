@@ -1,0 +1,16 @@
+﻿DFD - MODELO CONCEITUAL
+
+O arquivo diagramas.drawio preserva as oito paginas originais.
+Contexto: gerente, atendente e estoquista trocam solicitacoes e resultados com o sistema da loja.
+
+Processos e depositos previstos:
+RF0001 Estoque -> produtos e movimentacoes
+RF0002 Caixa -> lancamentos
+RF0003 Nota fiscal -> vendas e notas
+RF0004 Relatorio -> caixa e estoque
+RF0005 Orcamento -> produtos e orcamentos
+RF0006 Conta -> usuarios
+RF0007 Faturamento -> vendas e caixa
+RF0008 Consulta -> fornecedores
+
+Revisao pendente: RF0003 deve representar emissao fiscal; RF0004 e RF0007 sao exclusivos do gerente; RF0006 distingue criacao de conta de login; RF0008 trata consulta, nao necessariamente cadastro. O prototipo nao implementa depositos persistentes.

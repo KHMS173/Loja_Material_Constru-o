@@ -1,0 +1,45 @@
+﻿5. Dicionário de dados
+
+| Entidade | Campo | Tipo sugerido | Descrição / regra |
+| Usuário | id | inteiro | Identificador único. |
+| Usuário | nome | texto | Nome do colaborador. |
+| Usuário | login | texto | Único, obrigatório. |
+| Usuário | senha_hash | texto | Hash da senha; nunca armazenar senha pura em produção. |
+| Usuário | perfil | enum | gerente, atendente ou estoquista. |
+| Produto | id | inteiro | Identificador único. |
+| Produto | nome | texto | Nome/descrição do material. |
+| Produto | unidade | texto | un, saco, m, m², m³, kg, L ou lata. |
+| Produto | quantidade | decimal | Saldo atual; não pode ficar negativo. |
+| Produto | preco_custo | decimal | Custo unitário não negativo. |
+| Produto | preco_venda | decimal | Preço unitário não negativo. |
+| Produto | estoque_minimo | decimal | Limite para alerta. |
+| MovimentoEstoque | id | inteiro | Identificador do movimento. |
+| MovimentoEstoque | produto_id | inteiro | Produto movimentado. |
+| MovimentoEstoque | tipo | enum | entrada ou saída. |
+| MovimentoEstoque | quantidade | decimal | Deve ser maior que zero. |
+| MovimentoEstoque | valor_unitario | decimal | Valor unitário da movimentação. |
+| MovimentoEstoque | data_hora | data/hora | Momento do registro. |
+| MovimentoCaixa | id | inteiro | Identificador do lançamento. |
+| MovimentoCaixa | tipo | enum | entrada ou saída. |
+| MovimentoCaixa | descricao | texto | Motivo do lançamento. |
+| MovimentoCaixa | valor | decimal | Deve ser maior que zero. |
+| MovimentoCaixa | forma_pagamento | texto | Dinheiro, PIX, cartão etc. |
+| Orcamento | id | inteiro | Identificador do orçamento. |
+| Orcamento | itens | lista | Produtos, quantidades e preços. |
+| Orcamento | total | decimal | Soma dos itens. |
+| Orcamento | validade | data | Prazo de validade do orçamento. |
+| Fornecedor | id | inteiro | Identificador do fornecedor. |
+| Fornecedor | razao_social | texto | Nome empresarial. |
+| Fornecedor | cnpj | texto | CNPJ do fornecedor. |
+| Fornecedor | contato | texto | Telefone/e-mail. |
+| Fornecedor | prazo_entrega | texto | Prazo informado. |
+| Fornecedor | condicao_pagamento | texto | Condições comerciais. |
+
+Regras de integridade
+1. Identificadores são únicos.
+2. Campos obrigatórios não podem ficar vazios.
+3. Quantidade e valores monetários não podem ser negativos.
+4. Saída de estoque não pode exceder o saldo disponível.
+5. Login deve ser único.
+6. Apenas perfis autorizados podem acessar funcionalidades restritas.
+7. Valores monetários devem ser tratados com precisão decimal em uma versão de produção.

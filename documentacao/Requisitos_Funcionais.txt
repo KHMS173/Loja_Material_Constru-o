@@ -1,0 +1,51 @@
+﻿REQUISITOS FUNCIONAIS
+Fonte: requisitos.xlsx (conteudo original).
+
+ID: RF0001
+StakeHolder: Estoquista
+Requisitos: Controlar estoque
+Descrição: O sistema deve servir para a organização do estoque e anotar a entrada e saída dos produtos e valores
+Rastreio: RF0006
+-------------------------------------------------------
+ID: RF0002
+StakeHolder: Atendente, Gerente
+Requisitos: Registrar Caixa
+Descrição: O sistema deve registrar os valores de entrada e saída
+Rastreio: RF0001, RF0006
+-------------------------------------------------------
+ID: RF0003
+StakeHolder: Gerente/Atendente
+Requisitos: Gerar NFS
+Descrição: O sistema deve ser capaz de gerar uma nota fiscal após a venda do produto
+Rastreio: RF0002, RF0006
+-------------------------------------------------------
+ID: RF0004
+StakeHolder: Gerente
+Requisitos: Gerar Relatório
+Descrição: O sistema deve gerar um relatório mensal incluindo todos os gastos, lucros e estoques
+Rastreio: RF0002, RF0001, RF0006
+-------------------------------------------------------
+ID: RF0005
+StakeHolder: Gerente/Atendente
+Requisitos: Gerar Orçamento
+Descrição: O sistema deve ser capaz de gerar um relatório de orçamentos
+Rastreio: RF0001, RF0006
+-------------------------------------------------------
+ID: RF0006
+StakeHolder: Gerente
+Requisitos: Registrar Conta
+Descrição: O sistema deve permitir a criação de uma conta para utilização de recursos do sistema
+Rastreio: 
+-------------------------------------------------------
+ID: RF0007
+StakeHolder: Gerente
+Requisitos: Gerar Faturamento
+Descrição: O sistema deve ser capaz de gerar um relatório de faturamento
+Rastreio: RF0006, RF0004
+-------------------------------------------------------
+ID: RF0008
+StakeHolder: Gerente/Atendente
+Requisitos: Verificar Fornecedores
+Descrição: O sistema deve ser capaz de mostrar os fornecedores
+Rastreio: RF0006, RF0004
+-------------------------------------------------------

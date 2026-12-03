@@ -1,0 +1,8 @@
+*.exe
+*.o
+*.obj
+*.layout
+*.win
+*.bak
+latex/
+Makefile.win

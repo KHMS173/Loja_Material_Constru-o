@@ -1,0 +1,75 @@
+﻿REQUISITOS DE DOMÍNIO
+Fonte: requisitos.xlsx (conteudo original).
+
+ID: RD0001
+StakeHolder: Gerente/Atendente
+Requisitos: Emissão de nota fiscal
+Descrição: A nota fiscal deve seguir a legislação fiscal vigente (NFS-e/NF-e) e conter os dados obrigatórios: CNPJ, descrição dos itens, valores e impostos
+Rastreio: RF0003
+-------------------------------------------------------
+ID: RD0002
+StakeHolder: Estoquista
+Requisitos: Unidades de medida
+Descrição: O sistema deve tratar as unidades de medida típicas de materiais de construção: unidade, saco, metro, metro quadrado (m²), metro cúbico (m³), quilo, litro e lata
+Rastreio: RF0001
+-------------------------------------------------------
+ID: RD0003
+StakeHolder: Estoquista, Gerente
+Requisitos: Categorização de produtos
+Descrição: Os produtos devem ser organizados por categoria (cimento e argamassa, tintas, hidráulica, elétrica, ferramentas, pisos e revestimentos, madeiras, ferragens etc.)
+Rastreio: RF0001
+-------------------------------------------------------
+ID: RD0004
+StakeHolder: Estoquista
+Requisitos: Estoque mínimo
+Descrição: O sistema deve alertar quando um produto atingir a quantidade mínima de estoque definida
+Rastreio: RF0001
+-------------------------------------------------------
+ID: RD0005
+StakeHolder: Estoquista, Gerente
+Requisitos: Controle de lote e validade
+Descrição: Produtos com prazo de validade (cimento, tintas, colas, argamassas) devem ter lote e data de validade registrados
+Rastreio: RF0001
+-------------------------------------------------------
+ID: RD0006
+StakeHolder: Atendente, Gerente
+Requisitos: Venda fracionada
+Descrição: O sistema deve permitir a venda de produtos por fração (ex.: metros de fio, quilos de prego, litros de tinta)
+Rastreio: RF0002, RF0001
+-------------------------------------------------------
+ID: RD0007
+StakeHolder: Atendente, Gerente
+Requisitos: Orçamento com validade
+Descrição: O orçamento deve ter prazo de validade, pois os preços de materiais variam, e poder ser convertido em venda
+Rastreio: RF0005, RF0002
+-------------------------------------------------------
+ID: RD0008
+StakeHolder: Gerente
+Requisitos: Formas de pagamento
+Descrição: O caixa deve aceitar as formas de pagamento usadas no comércio (dinheiro, PIX, cartão de débito e crédito, boleto e venda a prazo)
+Rastreio: RF0002
+-------------------------------------------------------
+ID: RD0009
+StakeHolder: Gerente
+Requisitos: Cálculo de impostos
+Descrição: O sistema deve calcular os impostos incidentes sobre as vendas (ICMS, PIS, COFINS), conforme o regime tributário da empresa
+Rastreio: RF0003, RF0004
+-------------------------------------------------------
+ID: RD0010
+StakeHolder: Gerente
+Requisitos: Cadastro de fornecedores
+Descrição: O cadastro de fornecedores deve conter CNPJ, razão social, contato, prazo de entrega e condições de pagamento
+Rastreio: RF0008
+-------------------------------------------------------
+ID: RD0011
+StakeHolder: Atendente
+Requisitos: Entrega de materiais
+Descrição: O sistema deve registrar entregas de materiais pesados ou volumosos, com endereço e data de entrega
+Rastreio: RF0002
+-------------------------------------------------------
+ID: RD0012
+StakeHolder: Gerente
+Requisitos: Cálculo de lucro
+Descrição: O cálculo de lucro dos relatórios deve considerar preço de custo, preço de venda, impostos e despesas
+Rastreio: RF0004, RF0007
+-------------------------------------------------------

@@ -1,0 +1,75 @@
+﻿REQUISITOS NÃO FUNCIONAIS
+Fonte: requisitos.xlsx (conteudo original).
+
+ID: RNF0001
+StakeHolder: Gerente/Atendente
+Requisitos: Usabilidade
+Descrição: O sistema deve ter interface simples e intuitiva, permitindo que um atendente novo aprenda a registrar uma venda com no máximo 2 horas de treinamento
+Rastreio: RF0002, RF0003, RF0005
+-------------------------------------------------------
+ID: RNF0002
+StakeHolder: Gerente
+Requisitos: Segurança
+Descrição: O sistema deve exigir login e senha, com perfis de acesso diferentes (estoquista, atendente e gerente)
+Rastreio: RF0006
+-------------------------------------------------------
+ID: RNF0003
+StakeHolder: Gerente
+Requisitos: Criptografia de senhas
+Descrição: As senhas dos usuários devem ser armazenadas de forma criptografada (hash)
+Rastreio: RF0006
+-------------------------------------------------------
+ID: RNF0004
+StakeHolder: Atendente, Gerente
+Requisitos: Desempenho
+Descrição: O sistema deve responder às consultas e registros de venda em no máximo 3 segundos
+Rastreio: RF0001, RF0002
+-------------------------------------------------------
+ID: RNF0005
+StakeHolder: Gerente
+Requisitos: Disponibilidade
+Descrição: O sistema deve estar disponível no mínimo 99% do tempo durante o horário de funcionamento da loja
+Rastreio: Todos
+-------------------------------------------------------
+ID: RNF0006
+StakeHolder: Gerente
+Requisitos: Backup
+Descrição: O sistema deve realizar backup automático dos dados pelo menos uma vez ao dia
+Rastreio: RF0001, RF0002, RF0004
+-------------------------------------------------------
+ID: RNF0007
+StakeHolder: Gerente
+Requisitos: Confiabilidade
+Descrição: Em caso de falha (queda de energia ou de internet), o sistema não deve perder os dados de vendas já registradas
+Rastreio: RF0002, RF0003
+-------------------------------------------------------
+ID: RNF0008
+StakeHolder: Gerente
+Requisitos: Portabilidade
+Descrição: O sistema deve funcionar nos navegadores mais usados (Chrome, Edge, Firefox) e em computadores com Windows
+Rastreio: Todos
+-------------------------------------------------------
+ID: RNF0009
+StakeHolder: Gerente
+Requisitos: Escalabilidade
+Descrição: O sistema deve suportar o crescimento do número de produtos, clientes e usuários sem perda de desempenho
+Rastreio: RF0001, RF0008
+-------------------------------------------------------
+ID: RNF0010
+StakeHolder: Gerente
+Requisitos: Manutenibilidade
+Descrição: O sistema deve ser desenvolvido de forma modular e documentado, para facilitar correções e novas funcionalidades
+Rastreio: Todos
+-------------------------------------------------------
+ID: RNF0011
+StakeHolder: Gerente
+Requisitos: Confidencialidade (LGPD)
+Descrição: O sistema deve proteger os dados pessoais de clientes e fornecedores conforme a Lei Geral de Proteção de Dados
+Rastreio: RF0003, RF0008
+-------------------------------------------------------
+ID: RNF0012
+StakeHolder: Gerente/Atendente
+Requisitos: Compatibilidade de relatórios
+Descrição: Os relatórios devem poder ser exportados em PDF e Excel
+Rastreio: RF0004, RF0005, RF0007
+-------------------------------------------------------

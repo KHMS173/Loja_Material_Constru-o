@@ -1,0 +1,44 @@
+﻿COBERTURA DO PROTOTIPO
+
+Os 40 cenarios originais permanecem nao executados integralmente. Os testes MinUnit verificam apenas regras isoladas.
+
+CT0001: Parcial - calculo da entrada
+CT0002: Parcial - calculo da saida
+CT0003: Parcial - bloqueio por saldo
+CT0004: Parcial - zero e negativo
+CT0005: Nao implementado
+CT0006: Parcial - valor e saldo
+CT0007: Parcial - valor e saldo
+CT0008: Parcial - valor numerico invalido; texto nao testado
+CT0009: Parcial - calculo do saldo
+CT0010: Parcial - perfil estoquista
+CT0011: Nao implementado
+CT0012: Parcial - regra sem venda
+CT0013: Nao implementado
+CT0014: Parcial - regra de duplicidade
+CT0015: Nao implementado
+CT0016: Nao implementado
+CT0017: Nao implementado
+CT0018: Parcial - calculo do lucro
+CT0019: Parcial - perfil atendente
+CT0020: Nao implementado
+CT0021: Parcial - soma dos tres itens
+CT0022: Parcial - quantidade de itens zero
+CT0023: Parcial - quantidade indisponivel
+CT0024: Nao implementado
+CT0025: Nao implementado
+CT0026: Nao implementado
+CT0027: Nao implementado
+CT0028: Parcial - comparacao de login
+CT0029: Parcial - login e senha vazios
+CT0030: Parcial - comparacao de senha
+CT0031: Parcial - soma de vendas previamente selecionadas
+CT0032: Parcial - soma zerada
+CT0033: Parcial - ordem das datas
+CT0034: Parcial - perfil atendente
+CT0035: Nao implementado
+CT0036: Nao implementado
+CT0037: Parcial - comparacao de nome
+CT0038: Parcial - nome diferente
+CT0039: Nao implementado
+CT0040: Nao implementado

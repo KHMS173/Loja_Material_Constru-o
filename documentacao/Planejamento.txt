@@ -1,0 +1,45 @@
+﻿2. Planejamento
+
+2.1 Objetivo
+Entregar uma documentação consistente e um protótipo demonstrativo que permita executar casos de teste referentes aos requisitos da loja de materiais de construção.
+
+2.2 Escopo
+Inclui levantamento e organização dos requisitos, planejamento, casos de teste, DFDs, dicionário de dados, protótipo e testes unitários.
+
+Não inclui implantação comercial, integração fiscal, banco de dados permanente, integração bancária ou publicação em servidor.
+
+2.3 Etapas e entregáveis
+| Etapa | Atividade | Entregável |
+| 1 | Conferir requisitos e stakeholders | Catálogo RF/RNF/RD |
+| 2 | Planejar atividades | Plano e cronograma |
+| 3 | Revisar os casos de teste | Matriz de testes |
+| 4 | Modelar os fluxos | DFD contexto e nível 1 |
+| 5 | Definir dados | Dicionário de dados |
+| 6 | Construir protótipo | Aplicação C |
+| 7 | Automatizar testes | Testes com MinUnit |
+| 8 | Consolidar | Documentação e ZIP/GitHub |
+
+2.4 Cronograma sugerido
+| Período | Atividade |
+| Dia 1 | Conferência dos requisitos e divisão de tarefas |
+| Dia 2 | Planejamento, rastreabilidade e casos de teste |
+| Dia 3 | DFDs e dicionário de dados |
+| Dias 4 e 5 | Construção do protótipo |
+| Dia 6 | Execução, correção e registro dos testes |
+| Dia 7 | Revisão e entrega |
+
+2.5 Critérios de conclusão
+- Requisitos identificados e rastreáveis.
+- Casos de teste com pré-condição, passos e resultado esperado.
+- Diagramas e dicionário coerentes com o escopo.
+- Protótipo executável localmente.
+- Testes automatizados executáveis pelo Git Bash.
+- Documentação e arquivos organizados para entrega.
+
+2.6 Sugestão de divisão da equipe
+A divisão pode ser ajustada pelo grupo:
+- Integrante 1: requisitos e rastreabilidade.
+- Integrante 2: casos de teste e evidências.
+- Integrante 3: DFDs e dicionário de dados.
+- Integrante 4: protótipo e testes unitários.
+- Integrante 5: documentação, revisão e integração GitHub.

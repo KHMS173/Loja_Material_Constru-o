@@ -1,0 +1,1252 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Loja de Materiais de Construcao: Referência ao ficheiro teste_loja.c</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Loja de Materiais de Construcao
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('teste__loja_8c.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência ao ficheiro teste_loja.c</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Testes das funcoes descritas em <a class="el" href="main_8c.html" title="Funcoes basicas da loja de materiais de construcao.">main.c</a>.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;stdio.h&gt;</code><br />
+<code>#include &quot;minunit.h&quot;</code><br />
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a00ec8ec1a73d943d587e8c732dbf82ac" id="r_a00ec8ec1a73d943d587e8c732dbf82ac"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a00ec8ec1a73d943d587e8c732dbf82ac">entrada_estoque</a> (int estoque, int quantidade)</td></tr>
+<tr class="memdesc:a00ec8ec1a73d943d587e8c732dbf82ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registra entrada de produtos.  <br /></td></tr>
+<tr class="memitem:aca8ad2f405a8859e3855215e1e322685" id="r_aca8ad2f405a8859e3855215e1e322685"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aca8ad2f405a8859e3855215e1e322685">saida_estoque</a> (int estoque, int quantidade)</td></tr>
+<tr class="memdesc:aca8ad2f405a8859e3855215e1e322685"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registra saida de produtos.  <br /></td></tr>
+<tr class="memitem:ac7fa24312b21525b6172fc60ac437f5f" id="r_ac7fa24312b21525b6172fc60ac437f5f"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ac7fa24312b21525b6172fc60ac437f5f">valor_valido</a> (double valor)</td></tr>
+<tr class="memdesc:ac7fa24312b21525b6172fc60ac437f5f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica um valor monetario.  <br /></td></tr>
+<tr class="memitem:af549cbace331610acbecf3b792f420d9" id="r_af549cbace331610acbecf3b792f420d9"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#af549cbace331610acbecf3b792f420d9">saldo_caixa</a> (double entradas, double saidas)</td></tr>
+<tr class="memdesc:af549cbace331610acbecf3b792f420d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calcula saldo do caixa.  <br /></td></tr>
+<tr class="memitem:a532181b9e1fb0c2e34e6e990a4e6603f" id="r_a532181b9e1fb0c2e34e6e990a4e6603f"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a532181b9e1fb0c2e34e6e990a4e6603f">acesso_caixa</a> (int perfil)</td></tr>
+<tr class="memdesc:a532181b9e1fb0c2e34e6e990a4e6603f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica permissao de caixa.  <br /></td></tr>
+<tr class="memitem:af5dfd655d6d1f43694b84354ee27ed79" id="r_af5dfd655d6d1f43694b84354ee27ed79"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#af5dfd655d6d1f43694b84354ee27ed79">pode_emitir_nota</a> (int venda_registrada, int nota_existente)</td></tr>
+<tr class="memdesc:af5dfd655d6d1f43694b84354ee27ed79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica condicoes para emitir nota simulada.  <br /></td></tr>
+<tr class="memitem:a54467cb3596f0b6e5d592b4561b51a70" id="r_a54467cb3596f0b6e5d592b4561b51a70"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a54467cb3596f0b6e5d592b4561b51a70">lucro</a> (double entradas, double gastos)</td></tr>
+<tr class="memdesc:a54467cb3596f0b6e5d592b4561b51a70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calcula lucro simplificado.  <br /></td></tr>
+<tr class="memitem:a0001fd3eb8e81fc9f87f50d5960ab9c7" id="r_a0001fd3eb8e81fc9f87f50d5960ab9c7"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a0001fd3eb8e81fc9f87f50d5960ab9c7">acesso_relatorio</a> (int perfil)</td></tr>
+<tr class="memdesc:a0001fd3eb8e81fc9f87f50d5960ab9c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica acesso ao relatorio.  <br /></td></tr>
+<tr class="memitem:a23d812323d5d82e2faefe0dc304128c7" id="r_a23d812323d5d82e2faefe0dc304128c7"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a23d812323d5d82e2faefe0dc304128c7">orcamento_valido</a> (int itens)</td></tr>
+<tr class="memdesc:a23d812323d5d82e2faefe0dc304128c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica se orcamento possui itens.  <br /></td></tr>
+<tr class="memitem:a45871d0e8792f443f57d3ff0fdeafc90" id="r_a45871d0e8792f443f57d3ff0fdeafc90"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a45871d0e8792f443f57d3ff0fdeafc90">quantidade_disponivel</a> (int estoque, int quantidade)</td></tr>
+<tr class="memdesc:a45871d0e8792f443f57d3ff0fdeafc90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica disponibilidade de estoque.  <br /></td></tr>
+<tr class="memitem:a55750b3e93641b7c7acde91a719bf1e3" id="r_a55750b3e93641b7c7acde91a719bf1e3"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a55750b3e93641b7c7acde91a719bf1e3">total_item</a> (int quantidade, double preco)</td></tr>
+<tr class="memdesc:a55750b3e93641b7c7acde91a719bf1e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calcula total de um item.  <br /></td></tr>
+<tr class="memitem:a6bf76e6c3267265917d4e76bcf230912" id="r_a6bf76e6c3267265917d4e76bcf230912"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a6bf76e6c3267265917d4e76bcf230912">login_disponivel</a> (const char *existente, const char *novo)</td></tr>
+<tr class="memdesc:a6bf76e6c3267265917d4e76bcf230912"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compara dois logins.  <br /></td></tr>
+<tr class="memitem:a5ec36da20a3faab73d5abe46be70c2c1" id="r_a5ec36da20a3faab73d5abe46be70c2c1"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a5ec36da20a3faab73d5abe46be70c2c1">campos_validos</a> (const char *login, const char *senha)</td></tr>
+<tr class="memdesc:a5ec36da20a3faab73d5abe46be70c2c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica preenchimento dos campos.  <br /></td></tr>
+<tr class="memitem:a15d8913d8dd81b63d3121dd7720c6828" id="r_a15d8913d8dd81b63d3121dd7720c6828"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a15d8913d8dd81b63d3121dd7720c6828">autenticar</a> (const char *senha, const char *digitada)</td></tr>
+<tr class="memdesc:a15d8913d8dd81b63d3121dd7720c6828"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compara senhas para demonstracao.  <br /></td></tr>
+<tr class="memitem:ad6cecb4f5a9deaca19c02c365b3d6257" id="r_ad6cecb4f5a9deaca19c02c365b3d6257"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ad6cecb4f5a9deaca19c02c365b3d6257">periodo_valido</a> (int inicio, int fim)</td></tr>
+<tr class="memdesc:ad6cecb4f5a9deaca19c02c365b3d6257"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica ordem das datas.  <br /></td></tr>
+<tr class="memitem:a164442ae9889b4ba801bc74905c1041f" id="r_a164442ae9889b4ba801bc74905c1041f"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a164442ae9889b4ba801bc74905c1041f">faturamento</a> (double v1, double v2, double v3)</td></tr>
+<tr class="memdesc:a164442ae9889b4ba801bc74905c1041f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Soma tres valores de vendas.  <br /></td></tr>
+<tr class="memitem:a2474aeea6b6f9f0e3ee250883e9bffbd" id="r_a2474aeea6b6f9f0e3ee250883e9bffbd"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a2474aeea6b6f9f0e3ee250883e9bffbd">buscar_fornecedor</a> (const char *nome, const char *busca)</td></tr>
+<tr class="memdesc:a2474aeea6b6f9f0e3ee250883e9bffbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compara nome de fornecedor.  <br /></td></tr>
+<tr class="memitem:a05fd66ec464ee1c040438963f77c1aff" id="r_a05fd66ec464ee1c040438963f77c1aff"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a05fd66ec464ee1c040438963f77c1aff">MU_TEST</a> (teste_CT0001)</td></tr>
+<tr class="memdesc:a05fd66ec464ee1c040438963f77c1aff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0001.  <br /></td></tr>
+<tr class="memitem:ab1abe7fc850a0547f09fcae6b41fe891" id="r_ab1abe7fc850a0547f09fcae6b41fe891"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab1abe7fc850a0547f09fcae6b41fe891">MU_TEST</a> (teste_CT0002)</td></tr>
+<tr class="memdesc:ab1abe7fc850a0547f09fcae6b41fe891"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0002.  <br /></td></tr>
+<tr class="memitem:aa942434aa8c2be6f1f4535e5e6e62741" id="r_aa942434aa8c2be6f1f4535e5e6e62741"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa942434aa8c2be6f1f4535e5e6e62741">MU_TEST</a> (teste_CT0003)</td></tr>
+<tr class="memdesc:aa942434aa8c2be6f1f4535e5e6e62741"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0003.  <br /></td></tr>
+<tr class="memitem:afbe4270607c5d9d885723491b3b62427" id="r_afbe4270607c5d9d885723491b3b62427"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#afbe4270607c5d9d885723491b3b62427">MU_TEST</a> (teste_CT0004)</td></tr>
+<tr class="memdesc:afbe4270607c5d9d885723491b3b62427"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0004.  <br /></td></tr>
+<tr class="memitem:acf3221a4517484e74c06b4e3141375bf" id="r_acf3221a4517484e74c06b4e3141375bf"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#acf3221a4517484e74c06b4e3141375bf">MU_TEST</a> (teste_CT0006)</td></tr>
+<tr class="memdesc:acf3221a4517484e74c06b4e3141375bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0006.  <br /></td></tr>
+<tr class="memitem:a1742e406231ecf6b95a0cb3650fac86f" id="r_a1742e406231ecf6b95a0cb3650fac86f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a1742e406231ecf6b95a0cb3650fac86f">MU_TEST</a> (teste_CT0007)</td></tr>
+<tr class="memdesc:a1742e406231ecf6b95a0cb3650fac86f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0007.  <br /></td></tr>
+<tr class="memitem:af32b840ae2d6dfc8b438484210753b8d" id="r_af32b840ae2d6dfc8b438484210753b8d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#af32b840ae2d6dfc8b438484210753b8d">MU_TEST</a> (teste_CT0008)</td></tr>
+<tr class="memdesc:af32b840ae2d6dfc8b438484210753b8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0008.  <br /></td></tr>
+<tr class="memitem:a2ac040f2919e5df6204635fe43ad0f8f" id="r_a2ac040f2919e5df6204635fe43ad0f8f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2ac040f2919e5df6204635fe43ad0f8f">MU_TEST</a> (teste_CT0009)</td></tr>
+<tr class="memdesc:a2ac040f2919e5df6204635fe43ad0f8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0009.  <br /></td></tr>
+<tr class="memitem:af18e09faaca4b0985de9d2514e40464f" id="r_af18e09faaca4b0985de9d2514e40464f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#af18e09faaca4b0985de9d2514e40464f">MU_TEST</a> (teste_CT0010)</td></tr>
+<tr class="memdesc:af18e09faaca4b0985de9d2514e40464f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0010.  <br /></td></tr>
+<tr class="memitem:af4026874a60d56928abda5cef032daac" id="r_af4026874a60d56928abda5cef032daac"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#af4026874a60d56928abda5cef032daac">MU_TEST</a> (teste_CT0012)</td></tr>
+<tr class="memdesc:af4026874a60d56928abda5cef032daac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0012.  <br /></td></tr>
+<tr class="memitem:a7dd856a698dc69a20fc717f8242a4f3f" id="r_a7dd856a698dc69a20fc717f8242a4f3f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a7dd856a698dc69a20fc717f8242a4f3f">MU_TEST</a> (teste_CT0014)</td></tr>
+<tr class="memdesc:a7dd856a698dc69a20fc717f8242a4f3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0014.  <br /></td></tr>
+<tr class="memitem:accc7dacc809497b02e6ea5f566089d50" id="r_accc7dacc809497b02e6ea5f566089d50"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#accc7dacc809497b02e6ea5f566089d50">MU_TEST</a> (teste_CT0018)</td></tr>
+<tr class="memdesc:accc7dacc809497b02e6ea5f566089d50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0018.  <br /></td></tr>
+<tr class="memitem:aec799757777195264dea2fb51090440f" id="r_aec799757777195264dea2fb51090440f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aec799757777195264dea2fb51090440f">MU_TEST</a> (teste_CT0019)</td></tr>
+<tr class="memdesc:aec799757777195264dea2fb51090440f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0019.  <br /></td></tr>
+<tr class="memitem:ad69d781a6276cb4c24fef40f6e5db17c" id="r_ad69d781a6276cb4c24fef40f6e5db17c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ad69d781a6276cb4c24fef40f6e5db17c">MU_TEST</a> (teste_CT0021)</td></tr>
+<tr class="memdesc:ad69d781a6276cb4c24fef40f6e5db17c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0021.  <br /></td></tr>
+<tr class="memitem:abb281af2ec79f48b1028c409e583eecb" id="r_abb281af2ec79f48b1028c409e583eecb"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#abb281af2ec79f48b1028c409e583eecb">MU_TEST</a> (teste_CT0022)</td></tr>
+<tr class="memdesc:abb281af2ec79f48b1028c409e583eecb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0022.  <br /></td></tr>
+<tr class="memitem:a3c84d35a60a52779ab62fd71bc77e9ff" id="r_a3c84d35a60a52779ab62fd71bc77e9ff"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3c84d35a60a52779ab62fd71bc77e9ff">MU_TEST</a> (teste_CT0023)</td></tr>
+<tr class="memdesc:a3c84d35a60a52779ab62fd71bc77e9ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0023.  <br /></td></tr>
+<tr class="memitem:ad7c422139c78903d92826fba683d4283" id="r_ad7c422139c78903d92826fba683d4283"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ad7c422139c78903d92826fba683d4283">MU_TEST</a> (teste_CT0028)</td></tr>
+<tr class="memdesc:ad7c422139c78903d92826fba683d4283"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0028.  <br /></td></tr>
+<tr class="memitem:a5243162a27abc9beff045627e95d5432" id="r_a5243162a27abc9beff045627e95d5432"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a5243162a27abc9beff045627e95d5432">MU_TEST</a> (teste_CT0029)</td></tr>
+<tr class="memdesc:a5243162a27abc9beff045627e95d5432"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0029.  <br /></td></tr>
+<tr class="memitem:a45db0bb06a764ccb9fda136dafb38c8d" id="r_a45db0bb06a764ccb9fda136dafb38c8d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a45db0bb06a764ccb9fda136dafb38c8d">MU_TEST</a> (teste_CT0030)</td></tr>
+<tr class="memdesc:a45db0bb06a764ccb9fda136dafb38c8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0030.  <br /></td></tr>
+<tr class="memitem:a759bc66de99d6e262c2d14892fec3073" id="r_a759bc66de99d6e262c2d14892fec3073"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a759bc66de99d6e262c2d14892fec3073">MU_TEST</a> (teste_CT0031)</td></tr>
+<tr class="memdesc:a759bc66de99d6e262c2d14892fec3073"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0031.  <br /></td></tr>
+<tr class="memitem:a7649f12ed5e581dfa4ed360cee825296" id="r_a7649f12ed5e581dfa4ed360cee825296"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a7649f12ed5e581dfa4ed360cee825296">MU_TEST</a> (teste_CT0032)</td></tr>
+<tr class="memdesc:a7649f12ed5e581dfa4ed360cee825296"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0032.  <br /></td></tr>
+<tr class="memitem:a3f8f0acc397654c88995d42b972fc3ac" id="r_a3f8f0acc397654c88995d42b972fc3ac"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3f8f0acc397654c88995d42b972fc3ac">MU_TEST</a> (teste_CT0033)</td></tr>
+<tr class="memdesc:a3f8f0acc397654c88995d42b972fc3ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0033.  <br /></td></tr>
+<tr class="memitem:a6d01dedfd61f17f7d670fd11c03d476b" id="r_a6d01dedfd61f17f7d670fd11c03d476b"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a6d01dedfd61f17f7d670fd11c03d476b">MU_TEST</a> (teste_CT0034)</td></tr>
+<tr class="memdesc:a6d01dedfd61f17f7d670fd11c03d476b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0034.  <br /></td></tr>
+<tr class="memitem:a828b5cb8f755e1085077c01a64e6b1d6" id="r_a828b5cb8f755e1085077c01a64e6b1d6"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a828b5cb8f755e1085077c01a64e6b1d6">MU_TEST</a> (teste_CT0037)</td></tr>
+<tr class="memdesc:a828b5cb8f755e1085077c01a64e6b1d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0037.  <br /></td></tr>
+<tr class="memitem:a6432cb1c9d42c9433b3a7e2200452e28" id="r_a6432cb1c9d42c9433b3a7e2200452e28"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a6432cb1c9d42c9433b3a7e2200452e28">MU_TEST</a> (teste_CT0038)</td></tr>
+<tr class="memdesc:a6432cb1c9d42c9433b3a7e2200452e28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificacao parcial do caso CT0038.  <br /></td></tr>
+<tr class="memitem:a2f093aa9a6933b60da9651de479e2c50" id="r_a2f093aa9a6933b60da9651de479e2c50"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2f093aa9a6933b60da9651de479e2c50">MU_TEST_SUITE</a> (teste_suite)</td></tr>
+<tr class="memitem:ae66f6b31b5ad750f1fe042a706a4e3d4" id="r_ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a> ()</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Testes das funcoes descritas em <a class="el" href="main_8c.html" title="Funcoes basicas da loja de materiais de construcao.">main.c</a>. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
+<a id="a532181b9e1fb0c2e34e6e990a4e6603f" name="a532181b9e1fb0c2e34e6e990a4e6603f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a532181b9e1fb0c2e34e6e990a4e6603f">&#9670;&#160;</a></span>acesso_caixa()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int acesso_caixa </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>perfil</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica permissao de caixa. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">perfil</td><td>1 gerente, 2 atendente, 3 estoquista. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 se permitido, 0 caso contrario. </dd></dl>
+
+</div>
+</div>
+<a id="a0001fd3eb8e81fc9f87f50d5960ab9c7" name="a0001fd3eb8e81fc9f87f50d5960ab9c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0001fd3eb8e81fc9f87f50d5960ab9c7">&#9670;&#160;</a></span>acesso_relatorio()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int acesso_relatorio </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>perfil</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica acesso ao relatorio. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">perfil</td><td>Codigo do perfil. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 para gerente, 0 caso contrario. </dd></dl>
+
+</div>
+</div>
+<a id="a15d8913d8dd81b63d3121dd7720c6828" name="a15d8913d8dd81b63d3121dd7720c6828"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15d8913d8dd81b63d3121dd7720c6828">&#9670;&#160;</a></span>autenticar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int autenticar </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>senha</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>digitada</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Compara senhas para demonstracao. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">senha</td><td>Senha esperada. </td></tr>
+    <tr><td class="paramname">digitada</td><td>Senha informada. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 se iguais, 0 caso contrario. </dd></dl>
+
+</div>
+</div>
+<a id="a2474aeea6b6f9f0e3ee250883e9bffbd" name="a2474aeea6b6f9f0e3ee250883e9bffbd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2474aeea6b6f9f0e3ee250883e9bffbd">&#9670;&#160;</a></span>buscar_fornecedor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int buscar_fornecedor </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>nome</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>busca</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Compara nome de fornecedor. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">nome</td><td>Nome cadastrado. </td></tr>
+    <tr><td class="paramname">busca</td><td>Nome procurado. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 se iguais, 0 caso contrario. </dd></dl>
+
+</div>
+</div>
+<a id="a5ec36da20a3faab73d5abe46be70c2c1" name="a5ec36da20a3faab73d5abe46be70c2c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ec36da20a3faab73d5abe46be70c2c1">&#9670;&#160;</a></span>campos_validos()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int campos_validos </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>login</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>senha</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica preenchimento dos campos. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">login</td><td>Login informado. </td></tr>
+    <tr><td class="paramname">senha</td><td>Senha informada. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 se ambos preenchidos, 0 caso contrario. </dd></dl>
+
+</div>
+</div>
+<a id="a00ec8ec1a73d943d587e8c732dbf82ac" name="a00ec8ec1a73d943d587e8c732dbf82ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00ec8ec1a73d943d587e8c732dbf82ac">&#9670;&#160;</a></span>entrada_estoque()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int entrada_estoque </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>estoque</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>quantidade</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Registra entrada de produtos. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">estoque</td><td>Quantidade atual. </td></tr>
+    <tr><td class="paramname">quantidade</td><td>Quantidade recebida. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Estoque atualizado ou -1 se invalido. </dd></dl>
+
+</div>
+</div>
+<a id="a164442ae9889b4ba801bc74905c1041f" name="a164442ae9889b4ba801bc74905c1041f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a164442ae9889b4ba801bc74905c1041f">&#9670;&#160;</a></span>faturamento()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double faturamento </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>v1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>v2</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>v3</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Soma tres valores de vendas. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">v1</td><td>Primeira venda. </td></tr>
+    <tr><td class="paramname">v2</td><td>Segunda venda. </td></tr>
+    <tr><td class="paramname">v3</td><td>Terceira venda. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Soma dos tres valores. </dd></dl>
+
+</div>
+</div>
+<a id="a6bf76e6c3267265917d4e76bcf230912" name="a6bf76e6c3267265917d4e76bcf230912"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6bf76e6c3267265917d4e76bcf230912">&#9670;&#160;</a></span>login_disponivel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int login_disponivel </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>existente</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>novo</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Compara dois logins. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">existente</td><td>Login existente. </td></tr>
+    <tr><td class="paramname">novo</td><td>Login solicitado. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 se diferentes, 0 se iguais. </dd></dl>
+
+</div>
+</div>
+<a id="a54467cb3596f0b6e5d592b4561b51a70" name="a54467cb3596f0b6e5d592b4561b51a70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54467cb3596f0b6e5d592b4561b51a70">&#9670;&#160;</a></span>lucro()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double lucro </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>entradas</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>gastos</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calcula lucro simplificado. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">entradas</td><td>Total recebido. </td></tr>
+    <tr><td class="paramname">gastos</td><td>Total gasto. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Diferenca entre entradas e gastos. </dd></dl>
+
+</div>
+</div>
+<a id="ae66f6b31b5ad750f1fe042a706a4e3d4" name="ae66f6b31b5ad750f1fe042a706a4e3d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae66f6b31b5ad750f1fe042a706a4e3d4">&#9670;&#160;</a></span>main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int main </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a05fd66ec464ee1c040438963f77c1aff" name="a05fd66ec464ee1c040438963f77c1aff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a05fd66ec464ee1c040438963f77c1aff">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[1/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0001</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0001. </p>
+
+</div>
+</div>
+<a id="ab1abe7fc850a0547f09fcae6b41fe891" name="ab1abe7fc850a0547f09fcae6b41fe891"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1abe7fc850a0547f09fcae6b41fe891">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[2/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0002</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0002. </p>
+
+</div>
+</div>
+<a id="aa942434aa8c2be6f1f4535e5e6e62741" name="aa942434aa8c2be6f1f4535e5e6e62741"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa942434aa8c2be6f1f4535e5e6e62741">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[3/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0003</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0003. </p>
+
+</div>
+</div>
+<a id="afbe4270607c5d9d885723491b3b62427" name="afbe4270607c5d9d885723491b3b62427"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afbe4270607c5d9d885723491b3b62427">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[4/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0004</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0004. </p>
+
+</div>
+</div>
+<a id="acf3221a4517484e74c06b4e3141375bf" name="acf3221a4517484e74c06b4e3141375bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf3221a4517484e74c06b4e3141375bf">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[5/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0006</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0006. </p>
+
+</div>
+</div>
+<a id="a1742e406231ecf6b95a0cb3650fac86f" name="a1742e406231ecf6b95a0cb3650fac86f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1742e406231ecf6b95a0cb3650fac86f">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[6/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0007</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0007. </p>
+
+</div>
+</div>
+<a id="af32b840ae2d6dfc8b438484210753b8d" name="af32b840ae2d6dfc8b438484210753b8d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af32b840ae2d6dfc8b438484210753b8d">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[7/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0008</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0008. </p>
+
+</div>
+</div>
+<a id="a2ac040f2919e5df6204635fe43ad0f8f" name="a2ac040f2919e5df6204635fe43ad0f8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ac040f2919e5df6204635fe43ad0f8f">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[8/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0009</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0009. </p>
+
+</div>
+</div>
+<a id="af18e09faaca4b0985de9d2514e40464f" name="af18e09faaca4b0985de9d2514e40464f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af18e09faaca4b0985de9d2514e40464f">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[9/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0010</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0010. </p>
+
+</div>
+</div>
+<a id="af4026874a60d56928abda5cef032daac" name="af4026874a60d56928abda5cef032daac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4026874a60d56928abda5cef032daac">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[10/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0012</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0012. </p>
+
+</div>
+</div>
+<a id="a7dd856a698dc69a20fc717f8242a4f3f" name="a7dd856a698dc69a20fc717f8242a4f3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7dd856a698dc69a20fc717f8242a4f3f">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[11/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0014</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0014. </p>
+
+</div>
+</div>
+<a id="accc7dacc809497b02e6ea5f566089d50" name="accc7dacc809497b02e6ea5f566089d50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#accc7dacc809497b02e6ea5f566089d50">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[12/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0018</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0018. </p>
+
+</div>
+</div>
+<a id="aec799757777195264dea2fb51090440f" name="aec799757777195264dea2fb51090440f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec799757777195264dea2fb51090440f">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[13/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0019</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0019. </p>
+
+</div>
+</div>
+<a id="ad69d781a6276cb4c24fef40f6e5db17c" name="ad69d781a6276cb4c24fef40f6e5db17c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad69d781a6276cb4c24fef40f6e5db17c">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[14/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0021</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0021. </p>
+
+</div>
+</div>
+<a id="abb281af2ec79f48b1028c409e583eecb" name="abb281af2ec79f48b1028c409e583eecb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb281af2ec79f48b1028c409e583eecb">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[15/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0022</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0022. </p>
+
+</div>
+</div>
+<a id="a3c84d35a60a52779ab62fd71bc77e9ff" name="a3c84d35a60a52779ab62fd71bc77e9ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c84d35a60a52779ab62fd71bc77e9ff">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[16/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0023</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0023. </p>
+
+</div>
+</div>
+<a id="ad7c422139c78903d92826fba683d4283" name="ad7c422139c78903d92826fba683d4283"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad7c422139c78903d92826fba683d4283">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[17/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0028</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0028. </p>
+
+</div>
+</div>
+<a id="a5243162a27abc9beff045627e95d5432" name="a5243162a27abc9beff045627e95d5432"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5243162a27abc9beff045627e95d5432">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[18/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0029</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0029. </p>
+
+</div>
+</div>
+<a id="a45db0bb06a764ccb9fda136dafb38c8d" name="a45db0bb06a764ccb9fda136dafb38c8d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45db0bb06a764ccb9fda136dafb38c8d">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[19/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0030</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0030. </p>
+
+</div>
+</div>
+<a id="a759bc66de99d6e262c2d14892fec3073" name="a759bc66de99d6e262c2d14892fec3073"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a759bc66de99d6e262c2d14892fec3073">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[20/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0031</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0031. </p>
+
+</div>
+</div>
+<a id="a7649f12ed5e581dfa4ed360cee825296" name="a7649f12ed5e581dfa4ed360cee825296"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7649f12ed5e581dfa4ed360cee825296">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[21/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0032</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0032. </p>
+
+</div>
+</div>
+<a id="a3f8f0acc397654c88995d42b972fc3ac" name="a3f8f0acc397654c88995d42b972fc3ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f8f0acc397654c88995d42b972fc3ac">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[22/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0033</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0033. </p>
+
+</div>
+</div>
+<a id="a6d01dedfd61f17f7d670fd11c03d476b" name="a6d01dedfd61f17f7d670fd11c03d476b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d01dedfd61f17f7d670fd11c03d476b">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[23/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0034</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0034. </p>
+
+</div>
+</div>
+<a id="a828b5cb8f755e1085077c01a64e6b1d6" name="a828b5cb8f755e1085077c01a64e6b1d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a828b5cb8f755e1085077c01a64e6b1d6">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[24/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0037</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0037. </p>
+
+</div>
+</div>
+<a id="a6432cb1c9d42c9433b3a7e2200452e28" name="a6432cb1c9d42c9433b3a7e2200452e28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6432cb1c9d42c9433b3a7e2200452e28">&#9670;&#160;</a></span>MU_TEST() <span class="overload">[25/25]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST </td>
+          <td>(</td>
+          <td class="paramtype">teste_CT0038</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificacao parcial do caso CT0038. </p>
+
+</div>
+</div>
+<a id="a2f093aa9a6933b60da9651de479e2c50" name="a2f093aa9a6933b60da9651de479e2c50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f093aa9a6933b60da9651de479e2c50">&#9670;&#160;</a></span>MU_TEST_SUITE()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MU_TEST_SUITE </td>
+          <td>(</td>
+          <td class="paramtype">teste_suite</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a23d812323d5d82e2faefe0dc304128c7" name="a23d812323d5d82e2faefe0dc304128c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23d812323d5d82e2faefe0dc304128c7">&#9670;&#160;</a></span>orcamento_valido()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int orcamento_valido </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>itens</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica se orcamento possui itens. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">itens</td><td>Numero de itens. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 se houver itens, 0 caso contrario. </dd></dl>
+
+</div>
+</div>
+<a id="ad6cecb4f5a9deaca19c02c365b3d6257" name="ad6cecb4f5a9deaca19c02c365b3d6257"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6cecb4f5a9deaca19c02c365b3d6257">&#9670;&#160;</a></span>periodo_valido()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int periodo_valido </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>inicio</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>fim</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica ordem das datas. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">inicio</td><td>Data inicial no formato AAAAMMDD. </td></tr>
+    <tr><td class="paramname">fim</td><td>Data final no formato AAAAMMDD. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 se inicio nao posterior ao fim, 0 caso contrario. </dd></dl>
+
+</div>
+</div>
+<a id="af5dfd655d6d1f43694b84354ee27ed79" name="af5dfd655d6d1f43694b84354ee27ed79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5dfd655d6d1f43694b84354ee27ed79">&#9670;&#160;</a></span>pode_emitir_nota()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int pode_emitir_nota </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>venda_registrada</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nota_existente</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica condicoes para emitir nota simulada. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">venda_registrada</td><td>Indica venda registrada. </td></tr>
+    <tr><td class="paramname">nota_existente</td><td>Indica nota ja emitida. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 se permitido, 0 caso contrario. </dd></dl>
+
+</div>
+</div>
+<a id="a45871d0e8792f443f57d3ff0fdeafc90" name="a45871d0e8792f443f57d3ff0fdeafc90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45871d0e8792f443f57d3ff0fdeafc90">&#9670;&#160;</a></span>quantidade_disponivel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int quantidade_disponivel </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>estoque</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>quantidade</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica disponibilidade de estoque. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">estoque</td><td>Quantidade atual. </td></tr>
+    <tr><td class="paramname">quantidade</td><td>Quantidade solicitada. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 se disponivel, 0 caso contrario. </dd></dl>
+
+</div>
+</div>
+<a id="aca8ad2f405a8859e3855215e1e322685" name="aca8ad2f405a8859e3855215e1e322685"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca8ad2f405a8859e3855215e1e322685">&#9670;&#160;</a></span>saida_estoque()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int saida_estoque </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>estoque</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>quantidade</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Registra saida de produtos. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">estoque</td><td>Quantidade atual. </td></tr>
+    <tr><td class="paramname">quantidade</td><td>Quantidade retirada. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Estoque atualizado ou -1 se invalido. </dd></dl>
+
+</div>
+</div>
+<a id="af549cbace331610acbecf3b792f420d9" name="af549cbace331610acbecf3b792f420d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af549cbace331610acbecf3b792f420d9">&#9670;&#160;</a></span>saldo_caixa()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double saldo_caixa </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>entradas</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>saidas</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calcula saldo do caixa. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">entradas</td><td>Total recebido. </td></tr>
+    <tr><td class="paramname">saidas</td><td>Total pago. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Diferenca entre entradas e saidas. </dd></dl>
+
+</div>
+</div>
+<a id="a55750b3e93641b7c7acde91a719bf1e3" name="a55750b3e93641b7c7acde91a719bf1e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55750b3e93641b7c7acde91a719bf1e3">&#9670;&#160;</a></span>total_item()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double total_item </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>quantidade</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>preco</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calcula total de um item. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">quantidade</td><td>Quantidade solicitada. </td></tr>
+    <tr><td class="paramname">preco</td><td>Preco unitario. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Produto da quantidade pelo preco. </dd></dl>
+
+</div>
+</div>
+<a id="ac7fa24312b21525b6172fc60ac437f5f" name="ac7fa24312b21525b6172fc60ac437f5f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7fa24312b21525b6172fc60ac437f5f">&#9670;&#160;</a></span>valor_valido()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int valor_valido </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>valor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica um valor monetario. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">valor</td><td>Valor informado. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 se positivo e finito, 0 caso contrario. </dd></dl>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="teste__loja_8c.html">teste_loja.c</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

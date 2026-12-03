@@ -1,0 +1,363 @@
+﻿CASOS DE TESTE
+Fonte: requisitos.xlsx (conteudo original).
+
+ID: CT0001
+Requisito: RF0001
+Caso de Teste: Registrar entrada de produto
+Pré-condição: Estoquista logado; produto cadastrado
+Entrada / Passos: Registrar entrada de 100 sacos de cimento 50kg a R$ 35,00 cada
+Resultado Esperado: Estoque aumenta em 100 unidades; entrada registrada com data e valor
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0002
+Requisito: RF0001
+Caso de Teste: Registrar saída de produto
+Pré-condição: Produto com 100 unidades em estoque
+Entrada / Passos: Registrar saída de 10 unidades do produto
+Resultado Esperado: Estoque passa para 90 unidades; saída registrada com data e valor
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0003
+Requisito: RF0001
+Caso de Teste: Saída maior que o estoque disponível
+Pré-condição: Produto com 90 unidades em estoque
+Entrada / Passos: Tentar registrar saída de 150 unidades
+Resultado Esperado: Sistema bloqueia a operação e exibe mensagem de estoque insuficiente
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0004
+Requisito: RF0001
+Caso de Teste: Quantidade inválida
+Pré-condição: Estoquista logado
+Entrada / Passos: Registrar entrada com quantidade 0 e depois com quantidade negativa
+Resultado Esperado: Sistema rejeita os dois registros e informa que a quantidade é inválida
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0005
+Requisito: RF0001
+Caso de Teste: Consultar movimentações do estoque
+Pré-condição: Existem entradas e saídas registradas
+Entrada / Passos: Abrir a consulta de estoque e selecionar o produto
+Resultado Esperado: Lista com todas as entradas e saídas, com quantidades, valores e datas
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0006
+Requisito: RF0002
+Caso de Teste: Registrar entrada no caixa
+Pré-condição: Atendente logado; caixa aberto
+Entrada / Passos: Registrar venda em dinheiro de R$ 150,00
+Resultado Esperado: Valor registrado como entrada com data e hora
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0007
+Requisito: RF0002
+Caso de Teste: Registrar saída no caixa
+Pré-condição: Gerente logado; caixa aberto
+Entrada / Passos: Registrar pagamento de despesa de R$ 80,00
+Resultado Esperado: Valor registrado como saída com data e hora
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0008
+Requisito: RF0002
+Caso de Teste: Valor inválido
+Pré-condição: Atendente logado
+Entrada / Passos: Informar valor negativo e depois um texto (ex.: "abc") no campo de valor
+Resultado Esperado: Sistema rejeita o registro e exibe mensagem de valor inválido
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0009
+Requisito: RF0002
+Caso de Teste: Conferir saldo do caixa
+Pré-condição: Caixa zerado no início
+Entrada / Passos: Registrar entrada de R$ 150,00 e saída de R$ 80,00
+Resultado Esperado: Saldo do caixa exibido é de R$ 70,00
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0010
+Requisito: RF0002
+Caso de Teste: Acesso de usuário sem permissão
+Pré-condição: Estoquista logado
+Entrada / Passos: Tentar acessar a tela de caixa
+Resultado Esperado: Sistema nega o acesso à funcionalidade
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0011
+Requisito: RF0003
+Caso de Teste: Gerar nota após a venda
+Pré-condição: Venda finalizada e registrada
+Entrada / Passos: Selecionar a venda e clicar em Gerar NFS
+Resultado Esperado: Nota fiscal gerada com itens, valores e impostos da venda
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0012
+Requisito: RF0003
+Caso de Teste: Gerar nota sem venda registrada
+Pré-condição: Nenhuma venda selecionada
+Entrada / Passos: Clicar em Gerar NFS sem selecionar uma venda
+Resultado Esperado: Sistema bloqueia e informa que é necessário uma venda
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0013
+Requisito: RF0003
+Caso de Teste: Conferir dados da nota
+Pré-condição: Nota fiscal gerada
+Entrada / Passos: Comparar CNPJ, itens, quantidades e total da nota com a venda original
+Resultado Esperado: Todos os dados da nota coincidem com os da venda
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0014
+Requisito: RF0003
+Caso de Teste: Nota duplicada para a mesma venda
+Pré-condição: Venda que já possui nota gerada
+Entrada / Passos: Tentar gerar uma segunda nota para a mesma venda
+Resultado Esperado: Sistema impede a duplicidade ou avisa que já existe nota emitida
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0015
+Requisito: RF0003
+Caso de Teste: Venda com vários itens
+Pré-condição: Venda com 3 produtos diferentes
+Entrada / Passos: Gerar a nota da venda
+Resultado Esperado: Nota lista os 3 itens e o valor total é a soma correta dos itens
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0016
+Requisito: RF0004
+Caso de Teste: Gerar relatório mensal com movimentações
+Pré-condição: Mês com vendas, gastos e estoque registrados; gerente logado
+Entrada / Passos: Selecionar o mês e clicar em Gerar Relatório
+Resultado Esperado: Relatório exibe gastos, lucros e estoques do mês
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0017
+Requisito: RF0004
+Caso de Teste: Mês sem movimentações
+Pré-condição: Mês sem nenhum registro
+Entrada / Passos: Gerar relatório do mês
+Resultado Esperado: Relatório é gerado com valores zerados, sem erro no sistema
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0018
+Requisito: RF0004
+Caso de Teste: Conferir cálculo do lucro
+Pré-condição: Mês com entradas de R$ 1.000,00 e gastos de R$ 600,00
+Entrada / Passos: Gerar o relatório do mês
+Resultado Esperado: Lucro exibido é de R$ 400,00
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0019
+Requisito: RF0004
+Caso de Teste: Acesso de atendente ao relatório
+Pré-condição: Atendente logado
+Entrada / Passos: Tentar acessar Gerar Relatório
+Resultado Esperado: Sistema nega o acesso (função exclusiva do gerente)
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0020
+Requisito: RF0004
+Caso de Teste: Filtrar por mês e ano
+Pré-condição: Dados registrados em meses diferentes
+Entrada / Passos: Gerar relatório de um mês específico
+Resultado Esperado: Relatório mostra apenas os dados do período selecionado
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0021
+Requisito: RF0005
+Caso de Teste: Gerar orçamento com produtos disponíveis
+Pré-condição: Atendente logado; 3 produtos em estoque
+Entrada / Passos: Adicionar os 3 produtos ao orçamento e gerar
+Resultado Esperado: Orçamento gerado com itens, quantidades e valor total
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0022
+Requisito: RF0005
+Caso de Teste: Orçamento sem itens
+Pré-condição: Atendente logado
+Entrada / Passos: Tentar gerar orçamento sem adicionar nenhum produto
+Resultado Esperado: Sistema bloqueia e informa que é necessário incluir ao menos um item
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0023
+Requisito: RF0005
+Caso de Teste: Quantidade maior que o estoque
+Pré-condição: Produto com 10 unidades em estoque
+Entrada / Passos: Adicionar 50 unidades do produto ao orçamento
+Resultado Esperado: Sistema avisa sobre a indisponibilidade da quantidade solicitada
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0024
+Requisito: RF0005
+Caso de Teste: Listar orçamentos gerados
+Pré-condição: Existem orçamentos gerados
+Entrada / Passos: Abrir o relatório de orçamentos
+Resultado Esperado: Lista exibe todos os orçamentos com data, itens e valores
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0025
+Requisito: RF0005
+Caso de Teste: Orçamento não altera o estoque
+Pré-condição: Produto com 100 unidades em estoque
+Entrada / Passos: Gerar orçamento de 20 unidades e consultar o estoque
+Resultado Esperado: Estoque continua com 100 unidades
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0026
+Requisito: RF0006
+Caso de Teste: Criar conta com dados válidos
+Pré-condição: Gerente logado
+Entrada / Passos: Preencher nome, login, senha e perfil e salvar
+Resultado Esperado: Conta criada com sucesso e exibida na lista de usuários
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0027
+Requisito: RF0006
+Caso de Teste: Login com a conta criada
+Pré-condição: Conta recém-criada
+Entrada / Passos: Entrar com o login e a senha cadastrados
+Resultado Esperado: Acesso liberado com as permissões do perfil da conta
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0028
+Requisito: RF0006
+Caso de Teste: Login já existente
+Pré-condição: Já existe conta com o login "joao"
+Entrada / Passos: Tentar criar outra conta com o login "joao"
+Resultado Esperado: Sistema rejeita e informa que o login já está em uso
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0029
+Requisito: RF0006
+Caso de Teste: Campos obrigatórios vazios
+Pré-condição: Gerente logado
+Entrada / Passos: Tentar salvar a conta deixando login e senha em branco
+Resultado Esperado: Sistema rejeita e indica os campos obrigatórios
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0030
+Requisito: RF0006
+Caso de Teste: Login com senha incorreta
+Pré-condição: Conta existente
+Entrada / Passos: Entrar com o login correto e senha errada
+Resultado Esperado: Acesso negado com mensagem de credenciais inválidas
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0031
+Requisito: RF0007
+Caso de Teste: Gerar faturamento de um período
+Pré-condição: Gerente logado; vendas no período
+Entrada / Passos: Informar data inicial e final e gerar o relatório
+Resultado Esperado: Total faturado é igual à soma das vendas do período
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0032
+Requisito: RF0007
+Caso de Teste: Período sem vendas
+Pré-condição: Nenhuma venda no período
+Entrada / Passos: Gerar o relatório do período
+Resultado Esperado: Relatório exibe faturamento de R$ 0,00, sem erro
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0033
+Requisito: RF0007
+Caso de Teste: Período inválido
+Pré-condição: Gerente logado
+Entrada / Passos: Informar data final anterior à data inicial
+Resultado Esperado: Sistema exibe mensagem de período inválido e não gera o relatório
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0034
+Requisito: RF0007
+Caso de Teste: Acesso de usuário sem permissão
+Pré-condição: Atendente logado
+Entrada / Passos: Tentar acessar Gerar Faturamento
+Resultado Esperado: Sistema nega o acesso (função exclusiva do gerente)
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0035
+Requisito: RF0007
+Caso de Teste: Conferir com os valores do caixa
+Pré-condição: Vendas registradas no caixa
+Entrada / Passos: Comparar o faturamento com as entradas de venda do caixa
+Resultado Esperado: Os valores do faturamento e do caixa são iguais
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0036
+Requisito: RF0008
+Caso de Teste: Listar fornecedores
+Pré-condição: Existem fornecedores cadastrados; usuário logado
+Entrada / Passos: Abrir a tela de Verificar Fornecedores
+Resultado Esperado: Lista com todos os fornecedores cadastrados
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0037
+Requisito: RF0008
+Caso de Teste: Buscar fornecedor existente
+Pré-condição: Fornecedor "Cimentos Brasil" cadastrado
+Entrada / Passos: Digitar o nome na busca
+Resultado Esperado: Fornecedor aparece nos resultados
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0038
+Requisito: RF0008
+Caso de Teste: Buscar fornecedor inexistente
+Pré-condição: Usuário logado
+Entrada / Passos: Buscar por um nome que não está cadastrado
+Resultado Esperado: Sistema informa que nenhum fornecedor foi encontrado
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0039
+Requisito: RF0008
+Caso de Teste: Visualizar dados do fornecedor
+Pré-condição: Fornecedor cadastrado
+Entrada / Passos: Selecionar um fornecedor da lista
+Resultado Esperado: Exibe CNPJ, contato e demais dados do fornecedor
+Tipo: Positivo
+Status: Não executado
+-------------------------------------------------------
+ID: CT0040
+Requisito: RF0008
+Caso de Teste: Acesso sem login
+Pré-condição: Usuário não autenticado
+Entrada / Passos: Tentar abrir a tela de fornecedores pelo endereço direto
+Resultado Esperado: Sistema redireciona para a tela de login
+Tipo: Negativo
+Status: Não executado
+-------------------------------------------------------
