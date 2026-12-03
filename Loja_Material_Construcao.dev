@@ -1,6 +1,6 @@
 [Project]
-FileName=Loja.dev
-Name=Projeto_Loja
+FileName=Loja_Material_Construção.dev
+Name=Loja.exe
 Type=1
 Ver=2
 ObjFiles=
@@ -19,7 +19,7 @@ ObjectOutput=
 LogOutput=
 LogOutputEnabled=0
 OverrideOutput=0
-OverrideOutputName=Loja.exe
+OverrideOutputName=Loja_Material_Construção.exe
 HostApplication=
 UseCustomMakefile=0
 CustomMakefile=
@@ -67,8 +67,8 @@ Folder=
 Compile=1
 Link=1
 Priority=1000
-OverrideBuildCmd=0
-BuildCmd=
+OverrideBuildCmd=1
+BuildCmd=$(CC) -c main.c -o main.o $(CFLAGS)
 
 [Unit3]
 FileName=teste_loja.c
@@ -77,6 +77,6 @@ Folder=
 Compile=1
 Link=1
 Priority=1000
-OverrideBuildCmd=0
-BuildCmd=
+OverrideBuildCmd=1
+BuildCmd=$(CC) -c Loja.exe-o teste_loja.o $(CFLAGS)
 
