@@ -10,7 +10,7 @@ O projeto possui caráter acadêmico e foi desenvolvido a partir do levantamento
 
 ## 2. Integrantes do grupo
 
-- [Inserir nomes dos integrantes]
+- Kauã Henrique, Diego, Luiz Fernando Silva
 
 ## 3. Objetivos
 
