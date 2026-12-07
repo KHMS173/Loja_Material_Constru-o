@@ -1,4 +1,4 @@
-Validacao local: GCC em Linux, nao Windows.
+Validacao local: Windows.
 ...........................
 
 25 tests, 27 assertions, 0 failures
